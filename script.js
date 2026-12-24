@@ -22,7 +22,7 @@
 
     /* menu on small screens: the page behind it cannot be reached while it is open */
     if (nav && menuBtn) {
-        const behind = document.querySelectorAll('main, footer');
+        const behind = document.querySelectorAll('.skip, main, footer');
         const setMenu = open => {
             root.classList.toggle('menu-open', open);
             menuBtn.setAttribute('aria-expanded', String(open));
@@ -30,7 +30,7 @@
             behind.forEach(el => { el.inert = open; });
         };
         menuBtn.addEventListener('click', () => setMenu(!root.classList.contains('menu-open')));
-        nav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+        header.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
         addEventListener('keydown', e => {
             if (e.key === 'Escape' && root.classList.contains('menu-open')) { setMenu(false); menuBtn.focus(); }
         });
