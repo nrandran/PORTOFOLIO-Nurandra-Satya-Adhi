@@ -6,26 +6,93 @@
     <title>Page not found | Nurandra Satya Adhi</title>
     <meta name="description" content="This page does not exist. Go back to the portfolio of Nurandra Satya Adhi.">
     <meta name="robots" content="noindex">
-    <meta name="theme-color" content="#FFFFFF">
-    <link rel="icon" href="/aset/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/Style.css">
-</head>
-<body>
+    <meta name="theme-color" content="#1C3FA8">
 
-<div class="cs-wrap">
-    <header class="cs-top"><a class="brand" href="/">Nurandra Satya Adhi</a></header>
-    <main class="nf">
-        <div>
-            <p class="label">Error 404</p>
-            <h1>This page does not exist.</h1>
-            <p>The link may be old or mistyped. Everything on this site can be reached from the home page.</p>
-            <div class="btns">
-                <a class="btn btn--solid" href="/">Go to the home page</a>
-                <a class="btn btn--line" href="/#work">See my work</a>
-            </div>
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/aset/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/aset/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="preload" href="/aset/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/Style.css">
+    <script src="/script.js" defer></script>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header" id="header">
+    <div class="wrap header__in">
+        <a class="wordmark" href="/index.html">Nurandra Satya Adhi</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav" aria-label="Main">
+            <ul>
+                <li><a href="/index.html#work">Work</a></li>
+                <li><a href="/index.html#skills">Skills</a></li>
+                <li><a href="/index.html#experience">Experience</a></li>
+                <li><a href="/index.html#about">About</a></li>
+                <li><a href="/index.html#contact">Contact</a></li>
+                <li><a class="btn" href="/CV-Nurandra-Satya-Adhi-EN.pdf" download>Download CV</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main" class="notfound on-blue">
+    <div class="wrap">
+        <h1>This page does not exist</h1>
+        <p>The link may be old or mistyped. Everything on this site can be reached from the home page.</p>
+        <div class="actions">
+            <a class="btn" href="/">Go to the home page</a>
+            <a class="btn btn--line" href="/#work">See the projects</a>
         </div>
-    </main>
-</div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="wrap">
+        <div class="footer__grid">
+            <div>
+                <a class="wordmark" href="/index.html">Nurandra Satya Adhi</a>
+                <p>Full-stack developer in Yogyakarta, Indonesia. HR, payroll and single sign-on systems for web and mobile.</p>
+            </div>
+            <nav aria-labelledby="foot-site">
+                <h2 id="foot-site">This site</h2>
+                <ul>
+                    <li><a href="/index.html#work">Work</a></li>
+                    <li><a href="/index.html#skills">Skills</a></li>
+                    <li><a href="/index.html#experience">Experience</a></li>
+                    <li><a href="/index.html#about">About</a></li>
+                    <li><a href="/index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <nav aria-labelledby="foot-cases">
+                <h2 id="foot-cases">Case studies</h2>
+                <ul>
+                    <li><a href="/work/gaia-core.html">GAIA Core</a></li>
+                    <li><a href="/work/techton-hr-portal.html">TechTon HR Portal</a></li>
+                    <li><a href="/work/techton-pas-mobile.html">TechTon PAS Mobile</a></li>
+                    <li><a href="/work/toton-websites.html">Toton Group websites</a></li>
+                    <li><a href="/work/smart-farming.html">Smart Farming</a></li>
+                    <li><a href="/studi-kasus-ui.html">UI/UX case study</a></li>
+                </ul>
+            </nav>
+            <nav aria-labelledby="foot-contact">
+                <h2 id="foot-contact">Get in touch</h2>
+                <ul>
+                    <li><a href="https://wa.me/6289649185124?text=Hello%20Nurandra%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/aset/icons.svg#whatsapp"/></svg>WhatsApp</a></li>
+                    <li><a href="mailto:nurandra770@gmail.com"><svg class="icon icon--line" aria-hidden="true"><use href="/aset/icons.svg#mail"/></svg>Email</a></li>
+                    <li><a href="https://github.com/nrandran" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/aset/icons.svg#github"/></svg>GitHub</a></li>
+                    <li><a href="https://www.instagram.com/nrandran/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/aset/icons.svg#instagram"/></svg>Instagram</a></li>
+                    <li><a href="/CV-Nurandra-Satya-Adhi-EN.pdf" download><svg class="icon icon--line" aria-hidden="true"><use href="/aset/icons.svg#download"/></svg>Download CV</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="footer__end">
+            <span>© <span data-year>2026</span> Nurandra Satya Adhi. Designed and built by me.</span>
+            <a href="#top">Back to top <svg class="icon icon--line" aria-hidden="true"><use href="/aset/icons.svg#up"/></svg></a>
+        </div>
+    </div>
+</footer>
 
 </body>
 </html>

@@ -1,0 +1,29 @@
+{
+  "name": "Nurandra Satya Adhi, Full-Stack Developer",
+  "short_name": "Nurandra",
+  "description": "Portfolio: HR, payroll and single sign-on systems for web and mobile.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#1C3FA8",
+  "theme_color": "#1C3FA8",
+  "icons": [
+    {
+      "src": "aset/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "aset/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "aset/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

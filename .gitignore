@@ -16,6 +16,8 @@ pdf$2
 /aset/*.png
 /aset/*.jpeg
 !/aset/apple-touch-icon.png
+!/aset/icon-192.png
+!/aset/icon-512.png
 
 # Source images that no page uses
 /aset/web/about.webp

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>GAIA Core: single sign-on and access control | Nurandra Satya Adhi</title>
+    <meta name="description" content="Case study: how I designed and built GAIA Core, the employee data, single sign-on and role-based access system behind Toton Group’s applications.">
+    <meta name="author" content="Nurandra Satya Adhi">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://portofolio-nurandra-satya-adhi.vercel.app/work/gaia-core.html">
+    <meta name="theme-color" content="#1C3FA8">
+
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Nurandra Satya Adhi">
+    <meta property="og:title" content="GAIA Core: single sign-on and access control">
+    <meta property="og:description" content="Case study: how I designed and built GAIA Core, the employee data, single sign-on and role-based access system behind Toton Group’s applications.">
+    <meta property="og:url" content="https://portofolio-nurandra-satya-adhi.vercel.app/work/gaia-core.html">
+    <meta property="og:image" content="https://portofolio-nurandra-satya-adhi.vercel.app/aset/og/gaia-core.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="GAIA Core case study: one account for every company application">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../favicon.ico" sizes="32x32">
+    <link rel="icon" href="../aset/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../aset/apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <link rel="preload" href="../aset/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../Style.css">
+    <script src="../script.js" defer></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://portofolio-nurandra-satya-adhi.vercel.app/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "GAIA Core",
+              "item": "https://portofolio-nurandra-satya-adhi.vercel.app/work/gaia-core.html"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "GAIA Core: single sign-on and access control",
+          "description": "Case study: how I designed and built GAIA Core, the employee data, single sign-on and role-based access system behind Toton Group’s applications.",
+          "url": "https://portofolio-nurandra-satya-adhi.vercel.app/work/gaia-core.html",
+          "inLanguage": "en",
+          "dateModified": "2026-12-25",
+          "image": "https://portofolio-nurandra-satya-adhi.vercel.app/aset/og/gaia-core.jpg",
+          "author": {
+            "@type": "Person",
+            "@id": "https://portofolio-nurandra-satya-adhi.vercel.app/#person",
+            "name": "Nurandra Satya Adhi",
+            "url": "https://portofolio-nurandra-satya-adhi.vercel.app/"
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header" id="header">
+    <div class="wrap header__in">
+        <a class="wordmark" href="../index.html">Nurandra Satya Adhi</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav" aria-label="Main">
+            <ul>
+                <li><a href="../index.html#work">Work</a></li>
+                <li><a href="../index.html#skills">Skills</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+                <li><a class="btn" href="../CV-Nurandra-Satya-Adhi-EN.pdf" download>Download CV</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+    <div class="page-head on-blue page-head--media">
+        <div class="wrap">
+            <nav class="crumbs" aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="../index.html#work">Work</a></li>
+                    <li aria-current="page">GAIA Core</li>
+                </ol>
+            </nav>
+            <h1>GAIA Core: one account for every company application</h1>
+            <p class="page-head__lead">GAIA Core holds the employee records at Toton Group, signs people in, and decides which applications and menus they can open. I designed it in Figma and built it from scratch.</p>
+            <dl class="page-facts">
+                <div><dt>My role</dt><dd>UI/UX, backend, integration, testing and documentation</dd></div>
+                <div><dt>Company</dt><dd>Toton Group, May 2026 to present</dd></div>
+                <div><dt>Built with</dt><dd>PHP (MVC), MySQL/MariaDB, REST API, OAuth 2.0, OpenID Connect</dd></div>
+                <div><dt>Access</dt><dd>Internal system, so there is no public demo or repository</dd></div>
+            </dl>
+        </div>
+        <figure class="page-media">
+            <div class="wrap">
+                <div class="shot"><img src="../aset/web/gaia-akses-640.webp" srcset="../aset/web/gaia-akses-640.webp 640w, ../aset/web/gaia-akses.webp 1262w" sizes="(max-width: 1280px) 92vw, 1200px" width="1262" height="624" alt="Access management in GAIA Core: three setup steps above a table of roles, allowed applications, menu counts and user counts"></div>
+                <figcaption class="caption">The access management page. The interface is in Indonesian, the language of the people who use it.</figcaption>
+            </div>
+        </figure>
+    </div>
+
+    <article class="article">
+        <section>
+            <div class="wrap">
+                <div class="split">
+                    <div class="split__side"><h2>In short</h2></div>
+                    <div>
+                        <dl class="rows">
+                            <div><dt>The problem</dt><dd>Every application has to know who an employee is and what they may open. Kept separately, that means several accounts and several access lists to maintain.</dd></div>
+                            <div><dt>What I built</dt><dd>One system for employee data, sign-in and role-based access that the other applications rely on.</dd></div>
+                            <div><dt>The result</dt><dd>Four applications behind one sign-in. The system runs at Toton Group, and I presented it to upper management.</dd></div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works">
+            <div class="wrap">
+                <div class="split">
+                    <div class="split__side"><h2>How one <span class="nb">sign-in</span> reaches every application</h2></div>
+                    <div>
+                        <div class="text">
+                            <p>An employee signs in with one GAIA account, using OAuth 2.0 and OpenID Connect. The role attached to that account decides which applications open and which menus appear inside them.</p>
+                            <p>GAIA is also an application of its own: it keeps employee data, the master lists of units, divisions and positions, and user management.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="wide">
+                    <figure class="map">
+                        <div class="map__grid">
+                            <div class="map__node"><b>Employee</b>One account</div>
+                            <svg class="map__line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H100"/></svg>
+                            <div class="map__node map__node--core"><b>GAIA Core</b>Signs people in, holds employee data, and checks what each role may open</div>
+                            <svg class="map__line map__line--fan" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H100"/><path d="M0 50C55 50 45 16.67 100 16.67"/><path d="M0 50C55 50 45 83.33 100 83.33"/></svg>
+                            <ul class="map__apps">
+                                <li><a class="map__node" href="../work/techton-hr-portal.html"><b>TechTon HR Portal</b>Attendance and payroll, web</a></li>
+                                <li><a class="map__node" href="../work/techton-pas-mobile.html"><b>TechTon PAS Mobile</b>Employee app, Android and iOS</a></li>
+                                <li><a class="map__node" href="../work/toton-websites.html#portal"><b>SMB-TGR Portal</b>Division dashboards, web</a></li>
+                            </ul>
+                        </div>
+                        <figcaption>One sign-in. Each role opens only the applications and menus it has been given.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="decisions">
+            <div class="wrap">
+                <div class="split">
+                    <div class="split__side"><h2>Four decisions behind the access page</h2></div>
+                    <div>
+                        <div class="points">
+                            <div>
+                                <h3>The order of work comes first</h3>
+                                <p>Permission settings are usually complicated, so the page opens with three short steps: create a role, set its menu access, add members. The rules use everyday language, for example “no tick means the menu does not appear”.</p>
+                                <div class="shot shot--start"><img src="../aset/web/gaia-steps.webp" width="945" height="86" alt="Three numbered steps in the interface: create a role, set menu access, add members" loading="lazy" decoding="async"></div>
+                            </div>
+                            <div>
+                                <h3>Access belongs to a role, and a user has one role</h3>
+                                <p>Administrators tick the menus a role may open in each application, then add people to it. Because a user has only one role, the answer to “what can this person open?” is always in one place.</p>
+                            </div>
+                            <div>
+                                <h3>The table answers the common questions</h3>
+                                <p>Each row shows the applications a role can enter, the number of menus and users, and whether the role is active. An administrator can review a role without opening it.</p>
+                                <div class="shot shot--end"><img src="../aset/web/gaia-roles.webp" width="756" height="222" alt="Role table with two roles, their allowed applications as labels, menu counts, user counts and status" loading="lazy" decoding="async"></div>
+                            </div>
+                            <div>
+                                <h3>Applications are registered, not built in</h3>
+                                <p>New applications are added and managed inside GAIA, so access stays under control from one centre as the list grows.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="security">
+            <div class="wrap">
+                <div class="split">
+                    <div class="split__side"><h2>Looking after employee data</h2></div>
+                    <div>
+                        <ul class="bullets">
+                            <li>An audit trail and a history of changes to employee data</li>
+                            <li>Secure import and export of employee data in Excel and CSV</li>
+                            <li>Hardened APIs between GAIA and the applications that depend on it</li>
+                            <li>Black box testing and full documentation of the system</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="my-part">
+            <div class="wrap">
+                <div class="split">
+                    <div class="split__side"><h2>What I did</h2></div>
+                    <div>
+                        <dl class="rows">
+                            <div><dt>Research</dt><dd>Talked through single sign-on with the IT and HR managers</dd></div>
+                            <div><dt>Design</dt><dd>Flows and screens in Figma, before any code</dd></div>
+                            <div><dt>Development</dt><dd>MVC structure, database, REST API, employee data, master units, divisions and positions, user and role management</dd></div>
+                            <div><dt>Integration</dt><dd>Sign-in for the <a href="techton-hr-portal.html">TechTon HR Portal</a>, <a href="techton-pas-mobile.html">TechTon PAS Mobile</a> and the <a class="nb" href="toton-websites.html#portal">SMB-TGR portal</a></dd></div>
+                            <div><dt>Handover</dt><dd>Documentation, training for HR users and a presentation to upper management</dd></div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </article>
+
+    <nav class="next" aria-label="Next case study">
+        <div class="wrap"><a href="techton-hr-portal.html"><span>Next case study</span><b>TechTon HR Portal</b></a></div>
+    </nav>
+
+    <section class="contact on-blue" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact__grid">
+            <div>
+                <h2 id="contact-title">Hiring, or planning a system like these?</h2>
+                <p class="contact__lead">Tell me about the role or the problem. I am open to full-stack, web and mobile developer roles, and to freelance projects. WhatsApp usually gets the fastest reply.</p>
+                <div class="actions">
+                    <a class="btn" href="https://wa.me/6289649185124?text=Hello%20Nurandra%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../aset/icons.svg#whatsapp"/></svg>Message me on WhatsApp</a>
+                    <a class="btn btn--line" href="mailto:nurandra770@gmail.com"><svg class="icon icon--line" aria-hidden="true"><use href="../aset/icons.svg#mail"/></svg>Send an email</a>
+                </div>
+            </div>
+            <dl class="contact__list">
+                <div><dt>WhatsApp</dt><dd><a href="https://wa.me/6289649185124?text=Hello%20Nurandra%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">+62 896 4918 5124</a></dd></div>
+                <div><dt>Email</dt><dd><a href="mailto:nurandra770@gmail.com">nurandra770@gmail.com</a></dd></div>
+                <div><dt>GitHub</dt><dd><a href="https://github.com/nrandran" target="_blank" rel="noopener">github.com/nrandran</a></dd></div>
+                <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/nrandran/" target="_blank" rel="noopener">@nrandran</a></dd></div>
+                <div><dt>CV (PDF)</dt><dd><a href="../CV-Nurandra-Satya-Adhi-EN.pdf" download>English</a><a href="../CV-Nurandra-Satya-Adhi.pdf" download hreflang="id">Indonesian</a></dd></div>
+                <div><dt>Location</dt><dd>Yogyakarta, Indonesia</dd></div>
+            </dl>
+        </div>
+        <img class="contact__scene" src="../aset/web/dome-1200.webp" srcset="../aset/web/dome-1200.webp 1200w, ../aset/web/dome.webp 2400w" sizes="(max-width: 960px) 1000px, 100vw" width="2400" height="1000" alt="" loading="lazy" decoding="async">
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="wrap">
+        <div class="footer__grid">
+            <div>
+                <a class="wordmark" href="../index.html">Nurandra Satya Adhi</a>
+                <p>Full-stack developer in Yogyakarta, Indonesia. HR, payroll and single sign-on systems for web and mobile.</p>
+            </div>
+            <nav aria-labelledby="foot-site">
+                <h2 id="foot-site">This site</h2>
+                <ul>
+                    <li><a href="../index.html#work">Work</a></li>
+                    <li><a href="../index.html#skills">Skills</a></li>
+                    <li><a href="../index.html#experience">Experience</a></li>
+                    <li><a href="../index.html#about">About</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <nav aria-labelledby="foot-cases">
+                <h2 id="foot-cases">Case studies</h2>
+                <ul>
+                    <li><a href="../work/gaia-core.html">GAIA Core</a></li>
+                    <li><a href="../work/techton-hr-portal.html">TechTon HR Portal</a></li>
+                    <li><a href="../work/techton-pas-mobile.html">TechTon PAS Mobile</a></li>
+                    <li><a href="../work/toton-websites.html">Toton Group websites</a></li>
+                    <li><a href="../work/smart-farming.html">Smart Farming</a></li>
+                    <li><a href="../studi-kasus-ui.html">UI/UX case study</a></li>
+                </ul>
+            </nav>
+            <nav aria-labelledby="foot-contact">
+                <h2 id="foot-contact">Get in touch</h2>
+                <ul>
+                    <li><a href="https://wa.me/6289649185124?text=Hello%20Nurandra%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../aset/icons.svg#whatsapp"/></svg>WhatsApp</a></li>
+                    <li><a href="mailto:nurandra770@gmail.com"><svg class="icon icon--line" aria-hidden="true"><use href="../aset/icons.svg#mail"/></svg>Email</a></li>
+                    <li><a href="https://github.com/nrandran" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../aset/icons.svg#github"/></svg>GitHub</a></li>
+                    <li><a href="https://www.instagram.com/nrandran/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../aset/icons.svg#instagram"/></svg>Instagram</a></li>
+                    <li><a href="../CV-Nurandra-Satya-Adhi-EN.pdf" download><svg class="icon icon--line" aria-hidden="true"><use href="../aset/icons.svg#download"/></svg>Download CV</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="footer__end">
+            <span>© <span data-year>2026</span> Nurandra Satya Adhi. Designed and built by me.</span>
+            <a href="#top">Back to top <svg class="icon icon--line" aria-hidden="true"><use href="../aset/icons.svg#up"/></svg></a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

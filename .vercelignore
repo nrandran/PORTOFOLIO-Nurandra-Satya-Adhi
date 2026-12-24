@@ -3,26 +3,35 @@
 /*
 !/index.html
 !/studi-kasus-ui.html
+!/work
 !/404.html
 !/Style.css
 !/script.js
+!/favicon.ico
+!/site.webmanifest
 !/robots.txt
 !/sitemap.xml
 !/vercel.json
 !/CV-Nurandra-Satya-Adhi.pdf
+!/CV-Nurandra-Satya-Adhi-EN.pdf
 !/aset
 /aset/*
 !/aset/favicon.svg
+!/aset/icons.svg
 !/aset/apple-touch-icon.png
+!/aset/icon-192.png
+!/aset/icon-512.png
 !/aset/fonts
-!/aset/tech
+!/aset/og
 !/aset/web
 
 # Source images that no page uses
 /aset/web/about.webp
 /aset/web/balap-kalcer.webp
 /aset/web/culturavista.webp
+/aset/web/finale.webp
 /aset/web/gaia-mockup.webp
+/aset/web/og.jpg
 /aset/web/org-kkn.webp
 /aset/web/org-pdd.webp
 /aset/web/org-staf-ahli.webp
