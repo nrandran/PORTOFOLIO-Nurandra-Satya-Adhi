@@ -1,0 +1,39 @@
+# Allow-list: only the files below are uploaded to Vercel.
+# Anything new (documents, originals, drafts) stays on this computer by default.
+/*
+!/index.html
+!/studi-kasus-ui.html
+!/404.html
+!/Style.css
+!/script.js
+!/robots.txt
+!/sitemap.xml
+!/vercel.json
+!/CV-Nurandra-Satya-Adhi.pdf
+!/aset
+/aset/*
+!/aset/favicon.svg
+!/aset/apple-touch-icon.png
+!/aset/fonts
+!/aset/tech
+!/aset/web
+
+# Source images that no page uses
+/aset/web/about.webp
+/aset/web/balap-kalcer.webp
+/aset/web/culturavista.webp
+/aset/web/gaia-mockup.webp
+/aset/web/org-kkn.webp
+/aset/web/org-pdd.webp
+/aset/web/org-staf-ahli.webp
+/aset/web/prodaes-ig.webp
+/aset/web/prodaes-rating.webp
+/aset/web/prodaes-shopee.webp
+/aset/web/prodaes-vest.webp
+/aset/web/prolift.webp
+/aset/web/sf-field.webp
+/aset/web/smb-cms.webp
+/aset/web/talent-1.webp
+/aset/web/talent-2.webp
+/aset/web/talent-3.webp
+/aset/web/talent-4.webp

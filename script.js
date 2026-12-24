@@ -30,11 +30,14 @@
         btn.setAttribute('aria-expanded', String(open));
         btn.textContent = open ? 'Close' : 'Menu';
         menu.setAttribute('aria-hidden', String(!open));
+        $$('main, footer').forEach(el => { el.inert = open; });
     }
     if (btn && menu) {
         btn.addEventListener('click', () => setMenu(!doc.classList.contains('menu-open')));
         menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-        addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+        addEventListener('keydown', e => {
+            if (e.key === 'Escape' && doc.classList.contains('menu-open')) { setMenu(false); btn.focus(); }
+        });
         matchMedia('(min-width: 901px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
     }
 

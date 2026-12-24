@@ -1,0 +1,38 @@
+# Local tooling
+.claude/
+.vercel/
+node_modules/
+
+# PRIVATE: identity card, diplomas, transcripts, photos, application letters.
+# This repository is public. Never remove these lines.
+CV/
+
+# Working files that the website does not use
+CV NURANDRA SATYA ADHI - indonesia.pdf
+pdf/
+pdf$2
+
+# Original photos and screenshots (some show personal data). The site uses aset/web/.
+/aset/*.png
+/aset/*.jpeg
+!/aset/apple-touch-icon.png
+
+# Source images that no page uses
+/aset/web/about.webp
+/aset/web/balap-kalcer.webp
+/aset/web/culturavista.webp
+/aset/web/gaia-mockup.webp
+/aset/web/org-kkn.webp
+/aset/web/org-pdd.webp
+/aset/web/org-staf-ahli.webp
+/aset/web/prodaes-ig.webp
+/aset/web/prodaes-rating.webp
+/aset/web/prodaes-shopee.webp
+/aset/web/prodaes-vest.webp
+/aset/web/prolift.webp
+/aset/web/sf-field.webp
+/aset/web/smb-cms.webp
+/aset/web/talent-1.webp
+/aset/web/talent-2.webp
+/aset/web/talent-3.webp
+/aset/web/talent-4.webp
