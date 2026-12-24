@@ -91,6 +91,7 @@ h2 { font-size: var(--t-h2); line-height: 1.15; letter-spacing: -.022em; }
 h3 { font-size: var(--t-h3); line-height: 1.22; letter-spacing: -.016em; }
 h4 { font-size: var(--t-h4); line-height: 1.3; letter-spacing: -.01em; }
 p { text-wrap: pretty; }
+figcaption, caption, .caption { text-wrap: balance; }
 b, strong { font-weight: 600; color: var(--ink); }
 cite { font-style: normal; font-weight: 600; color: var(--ink); }
 code { padding: .1em .35em; border-radius: 4px; background: var(--blue-50); font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .9em; color: var(--ink); }
@@ -517,7 +518,9 @@ code { padding: .1em .35em; border-radius: 4px; background: var(--blue-50); font
 }
 
 @media print {
-    .header, .skip, .contact__scene, .next, .hero__photo, .footer nav, .footer__end a { display: none; }
+    *, ::before, ::after { transition: none !important; animation: none !important; }
+    .nav, .menu-btn, .skip, .contact__scene, .next, .hero__photo, .footer nav, .footer__end a { display: none; }
+    .header { position: static; height: auto; padding-bottom: 20px; background: none; box-shadow: none; color: #000; }
     body, .hero, .facts, .page-head, .page-media, .contact, .footer, .section--tint, .map { background: none; color: #000; }
     .on-blue *, .footer *, .map * { color: #000 !important; }
     .map__node { border: 1px solid #999; background: none; }
