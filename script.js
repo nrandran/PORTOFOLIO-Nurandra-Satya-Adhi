@@ -17,7 +17,7 @@
     if (header) {
         const update = () => header.classList.toggle('is-solid', window.scrollY > 24);
         addEventListener('scroll', update, { passive: true });
-        update();
+        requestAnimationFrame(() => requestAnimationFrame(update)); /* after the first layout, so it does not force one */
     }
 
     /* menu on small screens: the page behind it cannot be reached while it is open */
