@@ -12,7 +12,7 @@ A static website in plain HTML, CSS and a little JavaScript. There is no framewo
 | --- | --- |
 | `index.html` | Home: projects, skills, experience, contact |
 | `work/gaia-core.html` | Case study: single sign-on, employee data and role-based access |
-| `work/techton-hr-portal.html` | Case study: attendance, approvals and payroll on the web |
+| `work/techton-pas-portal.html` | Case study: attendance, approvals and payroll on the web |
 | `work/techton-pas-mobile.html` | Case study: the Flutter app for employees |
 | `work/toton-websites.html` | Case study: smb-tgr.com with its CMS and portal, STA and Toton Hills |
 | `work/smart-farming.html` | Case study: final-year research, tested by ten farmers |
@@ -35,7 +35,7 @@ Opening `index.html` directly also works, except for the icons, which browsers o
 
 ## Structure
 
-- `Style.css` holds the design system. Colours, type sizes, spacing, corners and breakpoints are listed at the top of the file and reused everywhere.
+- `Style.css` holds the design system. Colors, type sizes, spacing, corners and breakpoints are listed at the top of the file and reused everywhere.
 - `script.js` handles the header, the menu on small screens and the footer year. Every page works without it.
 - `aset/icons.svg` is one file with all icons.
 - `aset/web/` holds the compressed pictures, `aset/og/` the pictures for link previews.

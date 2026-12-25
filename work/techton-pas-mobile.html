@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="format-detection" content="telephone=no">
     <title>TechTon PAS Mobile: a Flutter HR app | Nurandra Satya Adhi</title>
-    <meta name="description" content="Case study: a Flutter app for Android and iOS with company sign-in, photo attendance, leave and overtime approval, and PIN-protected payslips.">
+    <meta name="description" content="Case study: a Flutter app for Android and iOS with company sign-in, GPS and photo attendance, leave and overtime approval, and PIN-protected payslips.">
     <meta name="author" content="Nurandra Satya Adhi">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://portofolio-nurandra-satya-adhi.vercel.app/work/techton-pas-mobile.html">
@@ -15,7 +15,7 @@
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Nurandra Satya Adhi">
     <meta property="og:title" content="TechTon PAS Mobile: a Flutter HR app">
-    <meta property="og:description" content="Case study: a Flutter app for Android and iOS with company sign-in, photo attendance, leave and overtime approval, and PIN-protected payslips.">
+    <meta property="og:description" content="Case study: a Flutter app for Android and iOS with company sign-in, GPS and photo attendance, leave and overtime approval, and PIN-protected payslips.">
     <meta property="og:url" content="https://portofolio-nurandra-satya-adhi.vercel.app/work/techton-pas-mobile.html">
     <meta property="og:image" content="https://portofolio-nurandra-satya-adhi.vercel.app/aset/og/techton-pas-mobile.jpg">
     <meta property="og:image:width" content="1200">
@@ -54,7 +54,7 @@
         {
           "@type": "Article",
           "headline": "TechTon PAS Mobile: a Flutter HR app",
-          "description": "Case study: a Flutter app for Android and iOS with company sign-in, photo attendance, leave and overtime approval, and PIN-protected payslips.",
+          "description": "Case study: a Flutter app for Android and iOS with company sign-in, GPS and photo attendance, leave and overtime approval, and PIN-protected payslips.",
           "url": "https://portofolio-nurandra-satya-adhi.vercel.app/work/techton-pas-mobile.html",
           "inLanguage": "en",
           "dateModified": "2026-12-25",
@@ -107,7 +107,7 @@
             <h1>TechTon PAS Mobile: attendance, requests and payslips on a phone</h1>
             <p class="page-head__lead">A Flutter app for Android and iOS that I built from scratch. Employees use it for short daily tasks, and supervisors approve requests in the same place.</p>
             <dl class="page-facts">
-                <div><dt>My role</dt><dd>UI/UX, Flutter development, API integration and release</dd></div>
+                <div><dt>My role</dt><dd>UI/UX, Flutter development, REST&nbsp;API and deployment</dd></div>
                 <div><dt>Company</dt><dd>Toton Group, May 2026 to present</dd></div>
                 <div><dt>Built with</dt><dd>Flutter, Dart, REST&nbsp;API, Postman</dd></div>
                 <div><dt>Access</dt><dd>Internal app, so there is no public demo or repository</dd></div>
@@ -123,8 +123,8 @@
                     <div>
                         <dl class="rows">
                             <div><dt>The problem</dt><dd>Employees open the system briefly, on a phone, for one purpose: to record attendance, ask for leave or read a payslip.</dd></div>
-                            <div><dt>What I built</dt><dd>An app with company sign-in, photo attendance, requests, supervisor approval and payslips behind a PIN.</dd></div>
-                            <div><dt>The result</dt><dd>Released for Android and iOS, with the layout adapted to iPhone.</dd></div>
+                            <div><dt>What I built</dt><dd>An app with company sign-in, GPS and photo attendance, requests, supervisor approval and payslips behind a PIN.</dd></div>
+                            <div><dt>The result</dt><dd>Deployed to Android phones and iPhones, with a responsive layout for iPhone.</dd></div>
                         </dl>
                     </div>
                 </div>
@@ -145,10 +145,10 @@
                                 </div>
                             </div>
                             <div>
-                                <div class="shot"><img src="../aset/web/mobile-menu.webp" width="791" height="475" alt="Menu grid with coloured icons and two numbered badges" loading="lazy" decoding="async"></div>
+                                <div class="shot"><img src="../aset/web/mobile-menu.webp" width="791" height="475" alt="Menu grid with colored icons and two numbered badges" loading="lazy" decoding="async"></div>
                                 <div>
                                     <h3>Badges for what is waiting</h3>
-                                    <p>The menu is a grid of coloured icons in three columns. Numbers show the requests that still need action.</p>
+                                    <p>The menu is a grid of colored icons in three columns. Numbers show the requests that still need action.</p>
                                 </div>
                             </div>
                             <div>
@@ -170,7 +170,7 @@
                     <div class="split__side"><h2>What happens when someone records attendance</h2></div>
                     <div>
                         <div class="text">
-                            <p>Attendance is recorded with a photo. The app keeps that photo small, so sending it stays quick.</p>
+                            <p>Attendance is recorded with the phone’s GPS position and a photo. The app keeps that photo small, so sending it stays quick.</p>
                         </div>
                     </div>
                 </div>
@@ -179,7 +179,7 @@
                         <li><b>Sign in</b><p>The employee uses the same GAIA account as in the web applications.</p></li>
                         <li><b>Unlock</b><p>Fingerprint or Face&nbsp;ID confirms the person holding the phone.</p></li>
                         <li><b>Take a photo</b><p>The app compresses it automatically so the upload stays light.</p></li>
-                        <li><b>Send</b><p>The record travels through a secured REST&nbsp;API.</p></li>
+                        <li><b>Send</b><p>The photo and the GPS position travel through a secured REST&nbsp;API.</p></li>
                     </ol>
                 </div>
             </div>
@@ -197,11 +197,11 @@
                             </div>
                             <div>
                                 <h3>The device is checked too</h3>
-                                <p>The app validates the security of the device it runs on, next to biometric sign-in.</p>
+                                <p>Rooted devices are blocked, on top of the fingerprint or Face&nbsp;ID login.</p>
                             </div>
                             <div>
                                 <h3>The API is tested on its own</h3>
-                                <p>I secured the REST&nbsp;API and tested it directly with Postman, without going through the app.</p>
+                                <p>I developed more than 30 REST&nbsp;API endpoints. Attendance, leave, overtime and payslips are secured with Bearer tokens, which I tested directly in Postman, without going through the app.</p>
                             </div>
                         </div>
                     </div>
@@ -217,8 +217,8 @@
                         <dl class="rows">
                             <div><dt>Design</dt><dd>Home screen, menu grid and navigation, explained in the <a href="../studi-kasus-ui.html">UI/UX case study</a></dd></div>
                             <div><dt>Development</dt><dd>The whole Flutter app: dashboard, attendance, requests, approvals and payslips</dd></div>
-                            <div><dt>Integration</dt><dd>Single sign-on with <a href="gaia-core.html">GAIA Core</a> and data from the <a href="techton-hr-portal.html">TechTon HR Portal</a></dd></div>
-                            <div><dt>Release</dt><dd>Android, and iOS with a responsive layout for iPhone</dd></div>
+                            <div><dt>Integration</dt><dd>Single sign-on with <a href="gaia-core.html">GAIA Core</a> and data from the <a href="techton-pas-portal.html">TechTon PAS Portal</a></dd></div>
+                            <div><dt>Deployment</dt><dd>Android phones, and iPhones with a responsive layout</dd></div>
                         </dl>
                     </div>
                 </div>
@@ -243,10 +243,11 @@
             <dl class="contact__list">
                 <div><dt>WhatsApp</dt><dd><a href="https://wa.me/6289649185124?text=Hello%20Nurandra%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">+62 896 4918 5124</a></dd></div>
                 <div><dt>Email</dt><dd><a href="mailto:nurandra770@gmail.com">nurandra770@gmail.com</a></dd></div>
+                <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/nurandra-satya-adhi-329b10250/" target="_blank" rel="noopener">Nurandra Satya Adhi</a></dd></div>
                 <div><dt>GitHub</dt><dd><a href="https://github.com/nrandran" target="_blank" rel="noopener">github.com/nrandran</a></dd></div>
                 <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/nrandran/" target="_blank" rel="noopener">@nrandran</a></dd></div>
                 <div><dt>CV (PDF)</dt><dd><a href="../CV-Nurandra-Satya-Adhi-EN.pdf" download>English</a><a href="../CV-Nurandra-Satya-Adhi.pdf" download hreflang="id">Indonesian</a></dd></div>
-                <div><dt>Location</dt><dd>Yogyakarta, Indonesia</dd></div>
+                <div><dt>Location</dt><dd>Bekasi, Indonesia</dd></div>
             </dl>
         </div>
         <img class="contact__scene" src="../aset/web/dome-1200.webp" srcset="../aset/web/dome-1200.webp 1200w, ../aset/web/dome.webp 2400w" sizes="(max-width: 960px) 1000px, 100vw" width="2400" height="1000" alt="" loading="lazy" decoding="async">
@@ -259,7 +260,7 @@
         <div class="footer__grid">
             <div>
                 <a class="wordmark" href="../index.html">Nurandra Satya Adhi</a>
-                <p>Full-stack developer in Yogyakarta, Indonesia. HR, payroll and single sign-on systems for web and mobile.</p>
+                <p>Full-stack developer in Bekasi, Indonesia. HR, payroll and single sign-on systems for web and mobile.</p>
             </div>
             <nav aria-labelledby="foot-site">
                 <h2 id="foot-site">This site</h2>
@@ -275,7 +276,7 @@
                 <h2 id="foot-cases">Case studies</h2>
                 <ul>
                     <li><a href="../work/gaia-core.html">GAIA Core</a></li>
-                    <li><a href="../work/techton-hr-portal.html">TechTon HR Portal</a></li>
+                    <li><a href="../work/techton-pas-portal.html">TechTon PAS Portal</a></li>
                     <li><a href="../work/techton-pas-mobile.html">TechTon PAS Mobile</a></li>
                     <li><a href="../work/toton-websites.html">Toton Group websites</a></li>
                     <li><a href="../work/smart-farming.html">Smart Farming</a></li>
@@ -287,6 +288,7 @@
                 <ul>
                     <li><a href="https://wa.me/6289649185124?text=Hello%20Nurandra%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../aset/icons.svg#whatsapp"/></svg>WhatsApp</a></li>
                     <li><a href="mailto:nurandra770@gmail.com"><svg class="icon icon--line" aria-hidden="true"><use href="../aset/icons.svg#mail"/></svg>Email</a></li>
+                    <li><a href="https://www.linkedin.com/in/nurandra-satya-adhi-329b10250/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../aset/icons.svg#linkedin"/></svg>LinkedIn</a></li>
                     <li><a href="https://github.com/nrandran" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../aset/icons.svg#github"/></svg>GitHub</a></li>
                     <li><a href="https://www.instagram.com/nrandran/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../aset/icons.svg#instagram"/></svg>Instagram</a></li>
                     <li><a href="../CV-Nurandra-Satya-Adhi-EN.pdf" download><svg class="icon icon--line" aria-hidden="true"><use href="../aset/icons.svg#download"/></svg>Download CV</a></li>
