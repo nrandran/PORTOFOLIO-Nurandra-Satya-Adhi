@@ -1,6 +1,6 @@
 /* ==========================================================================
    Portfolio of Nurandra Satya Adhi
-   Header state, small-screen menu, current section, footer year.
+   Header state, small-screen menu, current section, language switch, footer year.
    Every page works without this file; it only adds comfort.
    ========================================================================== */
 (() => {
@@ -23,10 +23,11 @@
     /* menu on small screens: the page behind it cannot be reached while it is open */
     if (nav && menuBtn) {
         const behind = document.querySelectorAll('.skip, main, footer');
+        const close = root.lang === 'id' ? 'Tutup' : 'Close';
         const setMenu = open => {
             root.classList.toggle('menu-open', open);
             menuBtn.setAttribute('aria-expanded', String(open));
-            menuBtn.textContent = open ? 'Close' : 'Menu';
+            menuBtn.textContent = open ? close : 'Menu';
             behind.forEach(el => { el.inert = open; });
         };
         menuBtn.addEventListener('click', () => setMenu(!root.classList.contains('menu-open')));
@@ -35,6 +36,15 @@
             if (e.key === 'Escape' && root.classList.contains('menu-open')) { setMenu(false); menuBtn.focus(); }
         });
         matchMedia('(min-width: 960px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+    }
+
+    /* the language switch opens the other language at the section being read */
+    const other = document.querySelector('.lang a');
+    if (other) {
+        other.addEventListener('click', () => {
+            const read = [...document.querySelectorAll('section[id]')].filter(el => el.getBoundingClientRect().top < innerHeight / 3).pop();
+            other.hash = read && scrollY > 24 ? read.id : '';
+        });
     }
 
     /* underline the menu link of the section being read */

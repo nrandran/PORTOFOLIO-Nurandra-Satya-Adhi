@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no">
+    <title>GAIA Core: SSO dan hak akses | Nurandra Satya Adhi</title>
+    <meta name="description" content="Studi kasus: cara saya merancang dan membangun GAIA Core, sistem data karyawan, single sign-on, dan hak akses per role di balik aplikasi Toton Group.">
+    <meta name="author" content="Nurandra Satya Adhi">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://portofolio-nurandra-satya-adhi.vercel.app/id/work/gaia-core.html">
+    <link rel="alternate" hreflang="en" href="https://portofolio-nurandra-satya-adhi.vercel.app/work/gaia-core.html">
+    <link rel="alternate" hreflang="id" href="https://portofolio-nurandra-satya-adhi.vercel.app/id/work/gaia-core.html">
+    <link rel="alternate" hreflang="x-default" href="https://portofolio-nurandra-satya-adhi.vercel.app/work/gaia-core.html">
+    <meta name="theme-color" content="#1C3FA8">
+
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="Nurandra Satya Adhi">
+    <meta property="og:title" content="GAIA Core: SSO dan hak akses">
+    <meta property="og:description" content="Studi kasus: cara saya merancang dan membangun GAIA Core, sistem data karyawan, single sign-on, dan hak akses per role di balik aplikasi Toton Group.">
+    <meta property="og:url" content="https://portofolio-nurandra-satya-adhi.vercel.app/id/work/gaia-core.html">
+    <meta property="og:image" content="https://portofolio-nurandra-satya-adhi.vercel.app/aset/og/gaia-core-id.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Studi kasus GAIA Core: satu akun untuk semua aplikasi perusahaan">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../../favicon.ico" sizes="32x32">
+    <link rel="icon" href="../../aset/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../aset/apple-touch-icon.png">
+    <link rel="manifest" href="../../site.webmanifest">
+    <link rel="preload" href="../../aset/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../Style.css">
+    <script src="../../script.js" defer></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Beranda",
+              "item": "https://portofolio-nurandra-satya-adhi.vercel.app/id/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "GAIA Core",
+              "item": "https://portofolio-nurandra-satya-adhi.vercel.app/id/work/gaia-core.html"
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "GAIA Core: SSO dan hak akses",
+          "description": "Studi kasus: cara saya merancang dan membangun GAIA Core, sistem data karyawan, single sign-on, dan hak akses per role di balik aplikasi Toton Group.",
+          "url": "https://portofolio-nurandra-satya-adhi.vercel.app/id/work/gaia-core.html",
+          "inLanguage": "id",
+          "dateModified": "2026-12-25",
+          "image": "https://portofolio-nurandra-satya-adhi.vercel.app/aset/og/gaia-core-id.jpg",
+          "author": {
+            "@type": "Person",
+            "@id": "https://portofolio-nurandra-satya-adhi.vercel.app/#person",
+            "name": "Nurandra Satya Adhi",
+            "url": "https://portofolio-nurandra-satya-adhi.vercel.app/"
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body id="top">
+
+<a class="skip" href="#main">Langsung ke konten</a>
+
+<header class="header" id="header">
+    <div class="wrap header__in">
+        <a class="wordmark" href="../index.html">Nurandra Satya Adhi</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav" aria-label="Menu utama">
+            <ul>
+                <li><a href="../index.html#work">Proyek</a></li>
+                <li><a href="../index.html#skills">Keahlian</a></li>
+                <li><a href="../index.html#experience">Pengalaman</a></li>
+                <li><a href="../index.html#about">Tentang</a></li>
+                <li><a href="../index.html#contact">Kontak</a></li>
+                <li><a class="btn" href="../../CV-Nurandra-Satya-Adhi.pdf" download>Unduh CV</a></li>
+            </ul>
+        </nav>
+        <nav class="lang" aria-label="Bahasa">
+            <span aria-current="true">ID<span class="sr">, Bahasa Indonesia</span></span>
+            <a href="../../work/gaia-core.html" lang="en" hreflang="en">EN<span class="sr">, English</span></a>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+    <div class="page-head on-blue page-head--media">
+        <div class="wrap">
+            <nav class="crumbs" aria-label="Jejak navigasi">
+                <ol>
+                    <li><a href="../index.html#work">Proyek</a></li>
+                    <li aria-current="page">GAIA Core</li>
+                </ol>
+            </nav>
+            <h1>GAIA Core: satu akun untuk semua aplikasi perusahaan</h1>
+            <p class="page-head__lead">GAIA Core menyimpan data karyawan Toton Group, mengurus login, dan menentukan aplikasi serta menu yang boleh dibuka. Saya merancangnya di Figma dan membangunnya dari nol.</p>
+            <dl class="page-facts">
+                <div><dt>Peran saya</dt><dd>UI/UX, backend, integrasi, pengujian, dan dokumentasi</dd></div>
+                <div><dt>Perusahaan</dt><dd>Toton Group, Mei 2026 sampai sekarang</dd></div>
+                <div><dt>Teknologi</dt><dd>PHP&nbsp;8 (MVC), MySQL/<wbr>MariaDB, JavaScript, REST&nbsp;API, Figma</dd></div>
+                <div><dt>Akses</dt><dd>Sistem internal, jadi tidak ada demo atau repository publik</dd></div>
+            </dl>
+        </div>
+        <div class="page-media">
+            <figure class="wrap">
+                <div class="shot"><img src="../../aset/web/gaia-akses-768.webp" srcset="../../aset/web/gaia-akses-768.webp 768w, ../../aset/web/gaia-akses.webp 1262w" sizes="(max-width: 1280px) 92vw, 1200px" width="1262" height="624" alt="Manajemen akses di GAIA Core: tiga langkah pengaturan di atas tabel role, aplikasi yang diizinkan, jumlah menu, dan jumlah user" fetchpriority="high"></div>
+                <figcaption class="caption">Halaman manajemen akses di GAIA Core.</figcaption>
+            </figure>
+        </div>
+    </div>
+
+    <article class="article">
+        <section>
+            <div class="wrap">
+                <div class="split">
+                    <div class="split__side"><h2>Ringkasan</h2></div>
+                    <div>
+                        <dl class="rows">
+                            <div><dt>Masalah</dt><dd>Setiap aplikasi harus tahu siapa karyawannya dan apa yang boleh ia buka. Jika dikelola terpisah, ada banyak akun dan banyak daftar akses yang harus dirawat.</dd></div>
+                            <div><dt>Yang saya bangun</dt><dd>Satu sistem untuk data karyawan, login, dan hak akses per role, yang menjadi andalan aplikasi lain.</dd></div>
+                            <div><dt>Hasil</dt><dd>Empat aplikasi, cukup login sekali. Sistemnya berjalan di Toton Group dan sudah saya presentasikan kepada pimpinan perusahaan.</dd></div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works">
+            <div class="wrap">
+                <div class="split">
+                    <div class="split__side"><h2>Bagaimana satu login membuka semua aplikasi</h2></div>
+                    <div>
+                        <div class="text">
+                            <p>Karyawan login dengan satu akun GAIA. GAIA lalu menerbitkan access token yang berbatas waktu dan dapat dicabut, dan aplikasi lain memakainya untuk memeriksa siapa yang sedang login. Role pada akun itu menentukan aplikasi yang bisa dibuka dan menu yang muncul di dalamnya.</p>
+                            <p>GAIA juga aplikasi tersendiri: tempat data karyawan, data master unit, divisi, dan jabatan, serta manajemen pengguna.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="wide">
+                    <figure class="map">
+                        <div class="map__grid">
+                            <div class="map__node"><b>Karyawan</b>Satu akun</div>
+                            <svg class="map__line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H100"/></svg>
+                            <div class="map__node map__node--core"><b>GAIA Core</b>Mengurus login, menyimpan data karyawan, dan memeriksa apa yang boleh dibuka setiap role</div>
+                            <svg class="map__line map__line--fan" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50H100"/><path d="M0 50C55 50 45 16.67 100 16.67"/><path d="M0 50C55 50 45 83.33 100 83.33"/></svg>
+                            <ul class="map__apps">
+                                <li><a class="map__node" href="../work/techton-pas-portal.html"><b>TechTon PAS Portal</b>Absensi dan payroll, web</a></li>
+                                <li><a class="map__node" href="../work/techton-pas-mobile.html"><b>TechTon PAS Mobile</b>Aplikasi karyawan, Android dan iOS</a></li>
+                                <li><a class="map__node" href="../work/toton-websites.html#portal"><b>Portal SMB-TGR</b>Dashboard tiap divisi, web</a></li>
+                            </ul>
+                        </div>
+                        <figcaption>Cukup login sekali. Setiap role hanya membuka aplikasi dan menu yang diberikan kepadanya.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="decisions">
+            <div class="wrap">
+                <div class="split">
+                    <div class="split__side"><h2>Empat keputusan di balik halaman akses</h2></div>
+                    <div>
+                        <div class="points">
+                            <div>
+                                <h3>Urutan kerja tampil lebih dulu</h3>
+                                <p>Pengaturan izin biasanya rumit, jadi halaman ini dibuka dengan tiga langkah singkat: buat role, atur akses menu, tambah anggota. Aturannya memakai bahasa sehari-hari, misalnya “Tanpa centang = menu tidak muncul”.</p>
+                                <div class="shot shot--start"><img src="../../aset/web/gaia-steps.webp" width="945" height="86" alt="Tiga langkah bernomor di antarmuka: buat role, atur akses menu, tambah anggota" loading="lazy" decoding="async"></div>
+                            </div>
+                            <div>
+                                <h3>Akses melekat pada role, dan satu user punya satu role</h3>
+                                <p>Admin mencentang menu yang boleh dibuka sebuah role di setiap aplikasi, lalu memasukkan orang ke role itu. Karena satu user hanya punya satu role, jawaban untuk “orang ini boleh membuka apa saja?” selalu ada di satu tempat.</p>
+                            </div>
+                            <div>
+                                <h3>Tabelnya menjawab pertanyaan yang paling sering muncul</h3>
+                                <p>Setiap baris menampilkan aplikasi yang boleh dimasuki sebuah role, jumlah menu dan user, serta status aktifnya. Admin bisa memeriksa sebuah role tanpa membukanya.</p>
+                                <div class="shot shot--end"><img src="../../aset/web/gaia-roles.webp" width="756" height="222" alt="Tabel berisi dua role, dengan aplikasi yang diizinkan sebagai label, jumlah menu, jumlah user, dan status" loading="lazy" decoding="async"></div>
+                            </div>
+                            <div>
+                                <h3>Aplikasi didaftarkan, bukan ditanam di kode</h3>
+                                <p>Aplikasi baru ditambahkan dan dikelola di dalam GAIA, jadi akses tetap terkendali dari satu pusat meskipun daftarnya bertambah.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="security">
+            <div class="wrap">
+                <div class="split">
+                    <div class="split__side"><h2>Menjaga data karyawan</h2></div>
+                    <div>
+                        <ul class="bullets">
+                            <li>Audit trail dan riwayat perubahan data karyawan</li>
+                            <li>Impor dan ekspor data karyawan yang aman dalam format Excel dan CSV</li>
+                            <li>Penguatan keamanan API antara GAIA dan aplikasi yang bergantung padanya</li>
+                            <li>Black box testing dan dokumentasi sistem yang lengkap</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="my-part">
+            <div class="wrap">
+                <div class="split">
+                    <div class="split__side"><h2>Yang saya kerjakan</h2></div>
+                    <div>
+                        <dl class="rows">
+                            <div><dt>Riset</dt><dd>Membahas single sign-on bersama Manajer IT dan HRD</dd></div>
+                            <div><dt>Desain</dt><dd>Alur dan tampilan di Figma, sebelum menulis kode</dd></div>
+                            <div><dt>Pengembangan</dt><dd>Struktur MVC, database, REST&nbsp;API, data karyawan, master unit, divisi, dan jabatan, manajemen user dan role</dd></div>
+                            <div><dt>Integrasi</dt><dd>Login untuk <a href="techton-pas-portal.html">TechTon PAS Portal</a>, <a href="techton-pas-mobile.html">TechTon PAS Mobile</a>, dan <a class="nb" href="toton-websites.html#portal">portal SMB-TGR</a></dd></div>
+                            <div><dt>Serah terima</dt><dd>Dokumentasi, pelatihan pengguna HRD, dan presentasi kepada pimpinan perusahaan</dd></div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </article>
+
+    <nav class="next" aria-label="Studi kasus berikutnya">
+        <div class="wrap"><a href="techton-pas-portal.html"><span>Studi kasus berikutnya</span><b>TechTon PAS Portal</b><svg class="icon icon--line" aria-hidden="true"><use href="../../aset/icons.svg#next"/></svg></a></div>
+    </nav>
+
+    <section class="contact on-blue" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact__grid">
+            <div>
+                <h2 id="contact-title">Sedang mencari developer, atau merencanakan sistem seperti ini?</h2>
+                <p class="contact__lead">Ceritakan posisi yang dibuka atau masalah yang ingin diselesaikan. Saya terbuka untuk posisi <span class="nb">full-stack</span>, web, dan mobile developer, juga proyek freelance. Balasan tercepat biasanya lewat WhatsApp.</p>
+                <div class="actions">
+                    <a class="btn" href="https://wa.me/6289649185124?text=Halo%20Nurandra%2C%20saya%20sudah%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../../aset/icons.svg#whatsapp"/></svg>Kirim pesan WhatsApp</a>
+                    <a class="btn btn--line" href="mailto:nurandra770@gmail.com"><svg class="icon icon--line" aria-hidden="true"><use href="../../aset/icons.svg#mail"/></svg>Kirim email</a>
+                </div>
+            </div>
+            <dl class="contact__list">
+                <div><dt>WhatsApp</dt><dd><a href="https://wa.me/6289649185124?text=Halo%20Nurandra%2C%20saya%20sudah%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi." target="_blank" rel="noopener">+62 896 4918 5124</a></dd></div>
+                <div><dt>Email</dt><dd><a href="mailto:nurandra770@gmail.com">nurandra770@gmail.com</a></dd></div>
+                <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/nurandra-satya-adhi-329b10250/" target="_blank" rel="noopener">Nurandra Satya Adhi</a></dd></div>
+                <div><dt>GitHub</dt><dd><a href="https://github.com/nrandran" target="_blank" rel="noopener">github.com/nrandran</a></dd></div>
+                <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/nrandran/" target="_blank" rel="noopener">@nrandran</a></dd></div>
+                <div><dt>CV (PDF)</dt><dd><a href="../../CV-Nurandra-Satya-Adhi.pdf" download>Indonesia</a><a href="../../CV-Nurandra-Satya-Adhi-EN.pdf" download hreflang="en">Inggris</a></dd></div>
+                <div><dt>Lokasi</dt><dd>Bekasi, Indonesia</dd></div>
+            </dl>
+        </div>
+        <img class="contact__scene" src="../../aset/web/dome-1200.webp" srcset="../../aset/web/dome-1200.webp 1200w, ../../aset/web/dome.webp 2400w" sizes="(max-width: 960px) 1000px, 100vw" width="2400" height="1000" alt="" loading="lazy" decoding="async">
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="wrap">
+        <div class="footer__grid">
+            <div>
+                <a class="wordmark" href="../index.html">Nurandra Satya Adhi</a>
+                <p>Full-stack developer di Bekasi, Indonesia. Sistem HR, payroll, dan single sign-on untuk web dan mobile.</p>
+            </div>
+            <nav aria-labelledby="foot-site">
+                <h2 id="foot-site">Situs ini</h2>
+                <ul>
+                    <li><a href="../index.html#work">Proyek</a></li>
+                    <li><a href="../index.html#skills">Keahlian</a></li>
+                    <li><a href="../index.html#experience">Pengalaman</a></li>
+                    <li><a href="../index.html#about">Tentang</a></li>
+                    <li><a href="../index.html#contact">Kontak</a></li>
+                </ul>
+            </nav>
+            <nav aria-labelledby="foot-cases">
+                <h2 id="foot-cases">Studi kasus</h2>
+                <ul>
+                    <li><a href="../work/gaia-core.html">GAIA Core</a></li>
+                    <li><a href="../work/techton-pas-portal.html">TechTon PAS Portal</a></li>
+                    <li><a href="../work/techton-pas-mobile.html">TechTon PAS Mobile</a></li>
+                    <li><a href="../work/toton-websites.html">Website Toton Group</a></li>
+                    <li><a href="../work/smart-farming.html">Smart Farming</a></li>
+                    <li><a href="../studi-kasus-ui.html">Studi kasus UI/UX</a></li>
+                </ul>
+            </nav>
+            <nav aria-labelledby="foot-contact">
+                <h2 id="foot-contact">Hubungi saya</h2>
+                <ul>
+                    <li><a href="https://wa.me/6289649185124?text=Halo%20Nurandra%2C%20saya%20sudah%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../../aset/icons.svg#whatsapp"/></svg>WhatsApp</a></li>
+                    <li><a href="mailto:nurandra770@gmail.com"><svg class="icon icon--line" aria-hidden="true"><use href="../../aset/icons.svg#mail"/></svg>Email</a></li>
+                    <li><a href="https://www.linkedin.com/in/nurandra-satya-adhi-329b10250/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../../aset/icons.svg#linkedin"/></svg>LinkedIn</a></li>
+                    <li><a href="https://github.com/nrandran" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../../aset/icons.svg#github"/></svg>GitHub</a></li>
+                    <li><a href="https://www.instagram.com/nrandran/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="../../aset/icons.svg#instagram"/></svg>Instagram</a></li>
+                    <li><a href="../../CV-Nurandra-Satya-Adhi.pdf" download><svg class="icon icon--line" aria-hidden="true"><use href="../../aset/icons.svg#download"/></svg>Unduh CV</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="footer__end">
+            <span>© <span data-year>2026</span> Nurandra Satya Adhi. Saya rancang dan bangun sendiri.</span>
+            <a href="#top">Kembali ke atas <svg class="icon icon--line" aria-hidden="true"><use href="../../aset/icons.svg#up"/></svg></a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
