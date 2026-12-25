@@ -301,7 +301,7 @@ code { padding: .1em .35em; border-radius: 4px; background: var(--blue-50); font
 .flow--6 { --steps: 6; }
 
 /* one score against the usual average, on a track that runs from 0 to 100 */
-.score__row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 2.5rem; gap: var(--s4); align-items: center; padding: var(--s2) 0; color: var(--ink); }
+.score__row { display: grid; grid-template-columns: 12rem minmax(0, 1fr) 2.5rem; gap: var(--s4); align-items: center; padding: var(--s2) 0; color: var(--ink); }
 .score__row b { font-size: var(--t-h4); text-align: right; font-variant-numeric: tabular-nums; }
 .score__track { height: 20px; border-radius: 0 4px 4px 0; background: #E9EEF8; }
 .score__bar { display: block; width: 68%; height: 100%; border-radius: 0 4px 4px 0; background: #8491AB; }
@@ -458,10 +458,8 @@ code { padding: .1em .35em; border-radius: 4px; background: var(--blue-50); font
     .pair { padding: 0 10% 36px 0; }
     .pair .phone { width: 27%; }
     /* small details of a wide screen keep their real size, so they stay readable */
-    .shot--start, .shot--end { display: flex; }
-    .shot--end { justify-content: flex-end; }
-    .shot--start img, .shot--end img { flex: none; width: 945px; max-width: none; } /* the files' own widths, so their space is kept while they load */
-    .shot--end img { width: 756px; }
+    .shot--start { display: flex; }
+    .shot--start img { flex: none; width: 945px; max-width: none; } /* the file's own width, so its space is kept while it loads */
 
     .flow { --steps: 1; row-gap: 0; }
     .flow li, .flow li:last-child { padding: 0 0 26px 34px; }
@@ -483,6 +481,9 @@ code { padding: .1em .35em; border-radius: 4px; background: var(--blue-50); font
     .contact__list dt { font-size: var(--t-small); }
     .contact__list dd { font-size: clamp(var(--t-small), 4.9vw, 1em); }
     .shots { gap: 10px; }
+    /* the table from its third column on, so no word is cut */
+    .shot--end { display: flex; justify-content: flex-end; }
+    .shot--end img { flex: none; width: 172.2%; max-width: none; }
 }
 
 /* the narrowest phones only have room for the language to switch to */

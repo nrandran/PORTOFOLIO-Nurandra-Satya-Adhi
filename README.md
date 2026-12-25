@@ -45,7 +45,7 @@ Opening `index.html` directly also works, except for the icons, which browsers o
 - `script.js` handles the header, the menu on small screens, the language switch and the footer year. Every page works without it.
 - `aset/icons.svg` is one file with all icons.
 - `aset/web/` holds the compressed pictures, `aset/og/` the pictures for link previews (`-id` for the Indonesian pages).
-- `vercel.json` sets the security and cache headers.
+- `vercel.json` sets the security and cache headers. Browsers keep `Style.css`, `script.js` and the icons for five minutes, so a change to them can take that long to show.
 - `.vercelignore` is an allow-list. A new file is only published after it is added there.
 
 ## Credits

@@ -12,6 +12,10 @@
       ]
     },
     {
+      "source": "/(Style\\.css|script\\.js|aset/icons\\.svg)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=300" }]
+    },
+    {
       "source": "/aset/fonts/(.*)",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
     },
